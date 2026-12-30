@@ -19,8 +19,8 @@
 ### Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohitkumawat6132/mohitkumawat6132/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/mohitkumawat6132/mohitkumawat6132/output/snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohitkumawat-dev/mohitkumawat-dev/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/mohitkumawat-dev/mohitkumawat-dev/output/snake.svg" width="100%" alt="Animated snake moving across my GitHub contribution graph">
 </picture>
 
 <p align="center"><b>अंतः अस्ति प्रारंभः</b><br><sub>The end is the beginning.</sub></p>
